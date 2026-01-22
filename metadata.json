@@ -1,0 +1,8 @@
+
+{
+  "name": "Guía de Talentos para Nuevos Líderes",
+  "description": "Una plataforma interactiva de capacitación para líderes sobre gestión de talento y administración de personal, basada en el programa de mentoreo de fyo.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
